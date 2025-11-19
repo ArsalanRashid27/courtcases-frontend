@@ -1,0 +1,124 @@
+body {
+    background: #06204d;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+}
+
+.title {
+    margin-top: 20px;
+    font-size: 36px;
+}
+
+.subtitle {
+    margin-top: -10px;
+    opacity: 0.8;
+}
+
+.add-btn {
+    background: #00c957;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+.add-btn:hover { background: #00b44a; }
+
+.search-box {
+    margin: 30px auto;
+    display: flex;
+    justify-content: center;
+}
+
+#searchInput {
+    width: 50%;
+    padding: 15px;
+    font-size: 18px;
+    border-radius: 10px;
+    border: none;
+}
+
+.search-btn {
+    background: #1e90ff;
+    color: white;
+    padding: 15px 25px;
+    margin-left: 10px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+.search-btn:hover { background: #187bdf; }
+
+.result-card {
+    background: rgba(255,255,255,0.05);
+    padding: 20px;
+    width: 80%;
+    margin: 20px auto;
+    border-radius: 12px;
+    border-left: 5px solid #00d4ff;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.case-badge {
+    background: yellow;
+    padding: 5px 10px;
+    border-radius: 6px;
+    color: black;
+}
+
+.delete-btn {
+    cursor: pointer;
+    font-size: 22px;
+}
+.delete-btn:hover { color: red; transform: scale(1.2); }
+
+.modal {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: #0b2a4a;
+    padding: 30px;
+    border-radius: 15px;
+    width: 400px;
+}
+
+.modal input, .modal textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border: none;
+}
+
+.save-btn {
+    background: #00ff88;
+    padding: 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    border: none;
+}
+.cancel-btn {
+    background: red;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 10px;
+    cursor: pointer;
+    border: none;
+}
+
+.hidden { display: none; }

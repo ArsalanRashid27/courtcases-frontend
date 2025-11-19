@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Court Case Search Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <h1 class="title">⚖️ Court Case Search Portal</h1>
+    <p class="subtitle">Search cases in real-time while typing</p>
+
+    <button id="openAddModal" class="add-btn">➕ Add Case</button>
+
+    <!-- Search Box -->
+    <div class="search-box">
+        <input id="searchInput" type="text" placeholder="Search case number, advocate, or party">
+        <button id="searchBtn" class="search-btn">Search</button>
+    </div>
+
+    <!-- Results -->
+    <div id="results"></div>
+
+    <!-- Add Case Modal -->
+    <div id="addModal" class="modal hidden">
+        <div class="modal-content">
+            <h2>Add New Case</h2>
+
+            <input id="newCaseNumber" placeholder="Case Number (e.g., CWP-323)">
+            <textarea id="newParties" placeholder="Parties"></textarea>
+            <input id="newPetitioner" placeholder="Petitioner Advocate">
+            <input id="newRespondent" placeholder="Respondent Advocate">
+
+            <button id="saveCaseBtn" class="save-btn">Add Case</button>
+            <button id="cancelAdd" class="cancel-btn">Cancel</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
