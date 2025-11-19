@@ -1,7 +1,9 @@
 document.getElementById("searchInput").addEventListener("input", liveSearch);
 document.getElementById("searchBtn").addEventListener("click", liveSearch);
 
+const API_BASE = "https://court-backend-vip0.onrender.com";  // 🔥 RENDER URL
 const resultsDiv = document.getElementById("results");
+
 
 // LIVE SEARCH FUNCTION
 async function liveSearch() {
@@ -11,7 +13,7 @@ async function liveSearch() {
         return;
     }
 
-    const res = await fetch(`http://localhost:5000/api/search?query=${query}`);
+    const res = await fetch(`${API_BASE}/api/search?query=${query}`);
     const data = await res.json();
 
     resultsDiv.innerHTML = "";
@@ -32,11 +34,13 @@ async function liveSearch() {
 }
 
 
+
 // DELETE CASE
 async function deleteCase(id) {
+
     if (!confirm("Delete this case?")) return;
 
-    const res = await fetch(`http://localhost:5000/api/deletecase/${id}`, {
+    const res = await fetch(`${API_BASE}/api/deletecase/${id}`, {
         method: "DELETE"
     });
 
@@ -54,6 +58,7 @@ document.getElementById("openAddModal").onclick = () => modal.classList.remove("
 document.getElementById("cancelAdd").onclick = () => modal.classList.add("hidden");
 
 
+
 // SAVE CASE
 document.getElementById("saveCaseBtn").onclick = async () => {
     const body = {
@@ -63,7 +68,7 @@ document.getElementById("saveCaseBtn").onclick = async () => {
         RespondentAdvocate: document.getElementById("newRespondent").value
     };
 
-    const res = await fetch("http://localhost:5000/api/addcase", {
+    const res = await fetch(`${API_BASE}/api/addcase`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(body)
