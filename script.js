@@ -1,7 +1,7 @@
 document.getElementById("searchInput").addEventListener("input", liveSearch);
 document.getElementById("searchBtn").addEventListener("click", liveSearch);
 
-const API_BASE = "https://court-backend-vip0.onrender.com";  // 🔥 RENDER URL
+const API_BASE = "https://court-backend-v1p0.onrender.com";  // ✔ correct backend URL
 const resultsDiv = document.getElementById("results");
 
 
